@@ -1,0 +1,23 @@
+# Read about fixtures at https://api.rubyonrails.org/classes/ActiveRecord/FixtureSet.html
+
+one:
+  invoice_id: MyString
+  date_due: 2026-01-10 09:32:51
+  currency: MyString
+  description: MyText
+  seller_address_id: 1
+  recipient_address_id: 1
+  terms: MyString
+  status_sent: false
+  status_payed: false
+
+two:
+  invoice_id: MyString
+  date_due: 2026-01-10 09:32:51
+  currency: MyString
+  description: MyText
+  seller_address_id: 1
+  recipient_address_id: 1
+  terms: MyString
+  status_sent: false
+  status_payed: false
